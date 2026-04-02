@@ -40,8 +40,6 @@ const Homepage = () => {
                 <Navbar />
 
                 <div className="flex font-poppins justify-center items-center bg-sky-100 min-h-[90vh] px-12 overflow-hidden w-full">
-
-
                     <motion.div
                         variants={containerVariants}
                         initial="hidden"
@@ -50,19 +48,19 @@ const Homepage = () => {
                     >
 
 
-                        <div className="grid gap-5 flex-1 p-4">
+                        <div className="grid gap-7 flex-1 p-4">
                             <motion.h1
                                 variants={itemVariants}
-                                className="text-7xl font-semibold leading-tight text-slate-900"
+                                className="text-6xl font-semibold leading-tight text-slate-900"
                             >
-                                LEARN WITHOUT <br /> LIMITS.
+                                LEARN <br /> WITHOUT <br /> LIMITS.
                             </motion.h1>
 
                             <motion.h3
                                 variants={itemVariants}
-                                className="text-6xl font-semibold text-sky-600"
+                                className="text-5xl font-semibold text-sky-600"
                             >
-                                ANYTIME. ANYWHERE.
+                                ANYTIME. <br /> ANYWHERE.
                             </motion.h3>
 
                             <motion.p
